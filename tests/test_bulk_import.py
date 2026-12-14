@@ -2,13 +2,13 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.domain.bulk_import import (
+from timetable.domain.bulk_import import (
     BulkImportError,
     merge_bulk_entities,
     parse_bulk_entities,
     parse_bulk_table_rows,
 )
-from cizelge.domain.models import Branch, Project, Teacher
+from timetable.domain.models import Branch, Project, Teacher
 
 
 class BulkImportTests(unittest.TestCase):

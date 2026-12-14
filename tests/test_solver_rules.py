@@ -2,9 +2,9 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.domain.models import Branch, Constraint, Lesson, LessonHour, Project, Room, Teacher
-from cizelge.domain.rules import RULE_CATALOG
-from cizelge.solver import SolverSettings, TimetableSolver
+from timetable.domain.models import Branch, Constraint, Lesson, LessonHour, Project, Room, Teacher
+from timetable.domain.rules import RULE_CATALOG
+from timetable.solver import SolverSettings, TimetableSolver
 
 SETTINGS = SolverSettings(max_time_seconds=10, workers=2, stall_seconds=3)
 

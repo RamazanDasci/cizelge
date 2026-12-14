@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.i18n import init_i18n, set_language, tr
-from cizelge.i18n.catalog import PROJECT_LOCALE_CODES
+from timetable.i18n import init_i18n, set_language, tr
+from timetable.i18n.catalog import PROJECT_LOCALE_CODES
 
 
 class I18nTests(unittest.TestCase):

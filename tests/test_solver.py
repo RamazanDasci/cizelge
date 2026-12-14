@@ -4,7 +4,7 @@ import importlib.util
 import unittest
 from pathlib import Path
 
-from cizelge.domain.models import (
+from timetable.domain.models import (
     Branch,
     Constraint,
     Lesson,
@@ -13,8 +13,8 @@ from cizelge.domain.models import (
     Room,
     Teacher,
 )
-from cizelge.solver import SolverSettings, TimetableSolver
-from cizelge.storage.project_repository import ProjectRepository
+from timetable.solver import SolverSettings, TimetableSolver
+from timetable.storage.project_repository import ProjectRepository
 
 
 @unittest.skipUnless(importlib.util.find_spec("ortools"), "OR-Tools kurulu değil")
@@ -45,7 +45,7 @@ class TimetableSolverTests(unittest.TestCase):
 
     def test_sample_project_is_solved_without_core_collisions(self) -> None:
         project = ProjectRepository.load(
-            Path(__file__).resolve().parents[1] / "examples" / "ornek_okul.cizelge.json"
+            Path(__file__).resolve().parents[1] / "examples" / "ornek_okul.timetable.json"
         )
         result = TimetableSolver(
             project,

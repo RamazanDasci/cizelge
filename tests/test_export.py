@@ -4,9 +4,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from cizelge.domain.export import export_program, to_csv, to_html
-from cizelge.domain.models import Branch, Lesson, LessonHour, Project, ScheduleItem, Teacher
-from cizelge.i18n import init_i18n
+from timetable.domain.export import export_program, to_csv, to_html
+from timetable.domain.models import Branch, Lesson, LessonHour, Project, ScheduleItem, Teacher
+from timetable.i18n import init_i18n
 
 
 class ExportTests(unittest.TestCase):

@@ -7,7 +7,7 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
 from PySide6.QtWidgets import QApplication
 
-from cizelge.ui.branding import app_icon, app_logo_path, logo_pixmap
+from timetable.ui.branding import app_icon, app_logo_path, logo_pixmap
 
 
 class BrandingTests(unittest.TestCase):

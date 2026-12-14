@@ -4,8 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from cizelge.domain.models import Branch, Lesson, LessonHour, Project, Teacher
-from cizelge.storage.project_repository import ProjectRepository
+from timetable.domain.models import Branch, Lesson, LessonHour, Project, Teacher
+from timetable.storage.project_repository import ProjectRepository
 
 
 class ProjectRepositoryTests(unittest.TestCase):
@@ -26,7 +26,7 @@ class ProjectRepositoryTests(unittest.TestCase):
         )
 
         with tempfile.TemporaryDirectory() as directory:
-            path = Path(directory) / "proje.cizelge.json"
+            path = Path(directory) / "proje.timetable.json"
             ProjectRepository.save(project, path)
             loaded = ProjectRepository.load(path)
 

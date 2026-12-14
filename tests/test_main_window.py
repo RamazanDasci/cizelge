@@ -10,8 +10,8 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 from PySide6.QtCore import QSettings
 from PySide6.QtWidgets import QApplication
 
-from cizelge.i18n import init_i18n
-from cizelge.ui.main_window import MainWindow
+from timetable.i18n import init_i18n
+from timetable.ui.main_window import MainWindow
 
 
 class MainWindowTests(unittest.TestCase):

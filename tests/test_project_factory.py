@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.domain.project_factory import create_local_project
+from timetable.domain.project_factory import create_local_project
 
 
 class LocalProjectFactoryTests(unittest.TestCase):

@@ -8,8 +8,8 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QApplication
 
-from cizelge.domain.models import LessonHour, Project
-from cizelge.ui.constraint_editor import EntityChecklist, TimeGridSelector
+from timetable.domain.models import LessonHour, Project
+from timetable.ui.constraint_editor import EntityChecklist, TimeGridSelector
 
 
 class ConstraintWidgetInteractionTests(unittest.TestCase):

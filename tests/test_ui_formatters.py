@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.i18n import init_i18n
-from cizelge.ui.formatters import (
+from timetable.i18n import init_i18n
+from timetable.ui.formatters import (
     room_type_label,
     schedule_status_label,
 )

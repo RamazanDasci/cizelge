@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.domain.models import (
+from timetable.domain.models import (
     Branch,
     Lesson,
     LessonHour,
@@ -11,8 +11,8 @@ from cizelge.domain.models import (
     ScheduleResult,
     Teacher,
 )
-from cizelge.i18n import init_i18n
-from cizelge.domain.schedule_editor import (
+from timetable.i18n import init_i18n
+from timetable.domain.schedule_editor import (
     move_schedule_item,
     placed_hours,
     remove_schedule_item,

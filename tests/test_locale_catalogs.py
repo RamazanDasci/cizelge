@@ -4,11 +4,11 @@ import json
 import unittest
 from pathlib import Path
 
-from cizelge.i18n.catalog import PROJECT_LOCALE_CODES
+from timetable.i18n.catalog import PROJECT_LOCALE_CODES
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALES = ROOT / "cizelge" / "i18n" / "locales"
+LOCALES = ROOT / "timetable" / "i18n" / "locales"
 
 
 class LocaleCatalogTests(unittest.TestCase):

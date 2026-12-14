@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.domain.academic_year import (
+from timetable.domain.academic_year import (
     format_academic_year,
     normalize_academic_year,
     validate_academic_year,

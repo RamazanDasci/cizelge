@@ -10,8 +10,8 @@ if (-not (Test-Path $VenvPython)) {
 Push-Location $ProjectRoot
 try {
     & $VenvPython -m unittest discover -s tests -v
-    & $VenvPython -m PyInstaller --noconfirm --clean Cizelge.spec
-    Write-Host "EXE hazır: $ProjectRoot\dist\Cizelge\Cizelge.exe"
+    & $VenvPython -m PyInstaller --noconfirm --clean Timetable.spec
+    Write-Host "EXE hazır: $ProjectRoot\dist\Timetable\Timetable.exe"
 }
 finally {
     Pop-Location

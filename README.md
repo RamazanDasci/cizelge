@@ -1,4 +1,4 @@
-# Çizelge
+# Timetable
 
 [English](README.en.md)
 
@@ -28,7 +28,7 @@ git clone https://github.com/RamazanDasci/timetable.git
 cd timetable
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m cizelge
+.\.venv\Scripts\python.exe -m timetable
 ```
 
 İlk açılışta **Örnek Projeyi Dene** düğmesiyle hazır bir okul üzerinde gezebilirsiniz.
@@ -40,7 +40,7 @@ py -m venv .venv
 .\scripts\build.ps1
 ```
 
-Çıktı `dist\Cizelge\` klasörüdür (yaklaşık 190 MB); Python kurulu olmayan
+Çıktı `dist\Timetable\` klasörüdür (yaklaşık 190 MB); Python kurulu olmayan
 bilgisayara klasörü kopyalamak yeterlidir.
 
 ## Zayıf bilgisayarda kullanım

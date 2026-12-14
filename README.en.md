@@ -1,4 +1,4 @@
-# Çizelge
+# Timetable
 
 [Türkçe](README.md)
 
@@ -25,7 +25,7 @@ Requires Python 3.11 – 3.14.
 ```bash
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt   # Linux/macOS: .venv/bin/python
-.venv/Scripts/python -m cizelge
+.venv/Scripts/python -m timetable
 ```
 
 ## Known limitations

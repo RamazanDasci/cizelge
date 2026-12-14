@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.domain.models import (
+from timetable.domain.models import (
     Branch,
     Constraint,
     Lesson,
@@ -11,7 +11,7 @@ from cizelge.domain.models import (
     Room,
     Teacher,
 )
-from cizelge.domain.rules import (
+from timetable.domain.rules import (
     RULE_BY_KEY,
     RULE_CATALOG,
     constraint_summary,

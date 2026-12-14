@@ -19,15 +19,15 @@ Testler ekran gerektirmez (`QT_QPA_PLATFORM=offscreen` kendiliğinden ayarlanır
 
 ## Yeni kural eklemek
 
-1. `cizelge/domain/rules.py` içine `RuleDefinition` ekleyin.
-2. `cizelge/solver/engine.py` → `_ModelBuilder._add_rule` içinde uygulayın; zorunlu
+1. `timetable/domain/rules.py` içine `RuleDefinition` ekleyin.
+2. `timetable/solver/engine.py` → `_ModelBuilder._add_rule` içinde uygulayın; zorunlu
    ve tercih davranışı için `at_most`, `at_least`, `equal`, `forbid` yardımcıları var.
 3. `tests/test_solver_rules.py` içine davranışını sınayan bir test yazın.
 
 ## Yeni dil eklemek
 
-`cizelge/i18n/locales/en.json` dosyasını kopyalayıp çevirin ve dil kodunu
-`cizelge/i18n/catalog.py` dosyasına ekleyin. Testler tüm sözlüklerde aynı
+`timetable/i18n/locales/en.json` dosyasını kopyalayıp çevirin ve dil kodunu
+`timetable/i18n/catalog.py` dosyasına ekleyin. Testler tüm sözlüklerde aynı
 anahtarların bulunmasını ister.
 
 ## İlkeler

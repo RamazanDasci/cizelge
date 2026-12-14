@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from cizelge.domain.rules import RULE_BY_KEY, RULE_CATALOG
+from timetable.domain.rules import RULE_BY_KEY, RULE_CATALOG
 
 
 class RuleCatalogTests(unittest.TestCase):

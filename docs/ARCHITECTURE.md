@@ -1,10 +1,10 @@
 # Mimari
 
 ```
-cizelge/
+timetable/
   domain/    veri modeli, kural kataloğu, toplu içe aktarma, elle taşıma, dışa aktarma
   solver/    CP-SAT motoru (arayüzden bağımsız)
-  storage/   .cizelge.json proje dosyaları
+  storage/   .timetable.json proje dosyaları
   i18n/      arayüz sözlükleri
   ui/        PySide6 arayüzü; çözücü ayrı bir iş parçacığında çalışır
 ```
