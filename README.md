@@ -24,8 +24,8 @@ hesaplanır. Sıradan bir bilgisayarda çalışacak şekilde tasarlanmıştır.
 Python 3.11 – 3.14 gerekir. Komutlar Windows PowerShell içindir.
 
 ```powershell
-git clone https://github.com/RamazanDasci/cizelge.git cizelge
-cd cizelge
+git clone https://github.com/RamazanDasci/timetable.git
+cd timetable
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m cizelge
