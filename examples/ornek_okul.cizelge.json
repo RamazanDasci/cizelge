@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "id": "sample-project",
+  "name": "Örnek Okul",
+  "academic_year": "2026-2027",
+  "days": [
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday"
+  ],
+  "teachers": [
+    {
+      "id": "t-math",
+      "name": "Ayşe Yılmaz",
+      "code": "MAT01"
+    },
+    {
+      "id": "t-turkish",
+      "name": "Mehmet Kaya",
+      "code": "TRK01"
+    },
+    {
+      "id": "t-science",
+      "name": "Zeynep Demir",
+      "code": "FEN01"
+    }
+  ],
+  "branches": [
+    {
+      "id": "b-5a",
+      "name": "5-A",
+      "grade_level": "5"
+    },
+    {
+      "id": "b-5b",
+      "name": "5-B",
+      "grade_level": "5"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r-101",
+      "name": "Derslik 101",
+      "capacity": 30,
+      "room_type": "standard"
+    },
+    {
+      "id": "r-102",
+      "name": "Derslik 102",
+      "capacity": 30,
+      "room_type": "standard"
+    },
+    {
+      "id": "r-lab",
+      "name": "Fen Laboratuvarı",
+      "capacity": 24,
+      "room_type": "science_lab"
+    }
+  ],
+  "lesson_hours": [
+    {
+      "id": "h-1",
+      "number": 1,
+      "start_time": "08:30",
+      "end_time": "09:10"
+    },
+    {
+      "id": "h-2",
+      "number": 2,
+      "start_time": "09:20",
+      "end_time": "10:00"
+    },
+    {
+      "id": "h-3",
+      "number": 3,
+      "start_time": "10:15",
+      "end_time": "10:55"
+    },
+    {
+      "id": "h-4",
+      "number": 4,
+      "start_time": "11:05",
+      "end_time": "11:45"
+    },
+    {
+      "id": "h-5",
+      "number": 5,
+      "start_time": "12:40",
+      "end_time": "13:20"
+    },
+    {
+      "id": "h-6",
+      "number": 6,
+      "start_time": "13:30",
+      "end_time": "14:10"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l-5a-math",
+      "name": "Matematik",
+      "code": "5A-MAT",
+      "branch_id": "b-5a",
+      "teacher_ids": [
+        "t-math"
+      ],
+      "weekly_hours": 5,
+      "block_pattern": "2+2+1",
+      "room_type": ""
+    },
+    {
+      "id": "l-5a-turkish",
+      "name": "Türkçe",
+      "code": "5A-TRK",
+      "branch_id": "b-5a",
+      "teacher_ids": [
+        "t-turkish"
+      ],
+      "weekly_hours": 5,
+      "block_pattern": "2+2+1",
+      "room_type": ""
+    },
+    {
+      "id": "l-5a-science",
+      "name": "Fen Bilimleri",
+      "code": "5A-FEN",
+      "branch_id": "b-5a",
+      "teacher_ids": [
+        "t-science"
+      ],
+      "weekly_hours": 4,
+      "block_pattern": "2+2",
+      "room_type": "science_lab"
+    },
+    {
+      "id": "l-5b-math",
+      "name": "Matematik",
+      "code": "5B-MAT",
+      "branch_id": "b-5b",
+      "teacher_ids": [
+        "t-math"
+      ],
+      "weekly_hours": 5,
+      "block_pattern": "2+2+1",
+      "room_type": ""
+    },
+    {
+      "id": "l-5b-turkish",
+      "name": "Türkçe",
+      "code": "5B-TRK",
+      "branch_id": "b-5b",
+      "teacher_ids": [
+        "t-turkish"
+      ],
+      "weekly_hours": 5,
+      "block_pattern": "2+2+1",
+      "room_type": ""
+    },
+    {
+      "id": "l-5b-science",
+      "name": "Fen Bilimleri",
+      "code": "5B-FEN",
+      "branch_id": "b-5b",
+      "teacher_ids": [
+        "t-science"
+      ],
+      "weekly_hours": 4,
+      "block_pattern": "2+2",
+      "room_type": "science_lab"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "c-global",
+      "name": "Cuma son ders kapalı",
+      "constraint_type": "global_forbidden_times",
+      "level": "hard",
+      "weight": 10,
+      "enabled": true,
+      "parameters": {
+        "coordinates": [
+          {
+            "d": "friday",
+            "h": "h-6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-ayse",
+      "name": "Ayşe öğretmen pazartesi ilk ders müsait değil",
+      "constraint_type": "teacher_unavailable",
+      "level": "hard",
+      "weight": 10,
+      "enabled": true,
+      "parameters": {
+        "teacher_list": [
+          "t-math"
+        ],
+        "coordinates": [
+          {
+            "d": "monday",
+            "h": "h-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c-early",
+      "name": "Matematik erken saat tercihi",
+      "constraint_type": "lesson_preferred_start_set",
+      "level": "soft",
+      "weight": 30,
+      "enabled": true,
+      "parameters": {
+        "lesson_list": [
+          "l-5a-math",
+          "l-5b-math"
+        ],
+        "hour_list": [
+          "h-1",
+          "h-2",
+          "h-3"
+        ]
+      }
+    }
+  ],
+  "result": {
+    "status": "not_run",
+    "score": 0,
+    "items": [],
+    "unscheduled": [],
+    "diagnostics": [],
+    "wall_time_seconds": 0.0
+  }
+}
